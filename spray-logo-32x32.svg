@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <!-- Can body -->
+  <rect x="10" y="8" width="12" height="16" fill="#000000"/>
+  <!-- Fat cap -->
+  <rect x="12" y="5" width="8" height="3" fill="#000000"/>
+  <!-- Neon green stripe -->
+  <rect x="10" y="14" width="12" height="3" fill="#39FF14"/>
+  <!-- Text SPRAY -->
+  <text x="11" y="17" font-family="monospace" font-size="4" font-weight="bold" fill="#FFFFFF">SPRAY</text>
+</svg>
